@@ -1,0 +1,5 @@
+theme: jekyll-theme-cayman
+title: "Start Goal — Codex CLI skill"
+description: "Codex CLI skill for executable AI agent goals, long-running agentic tasks, Claude Code skill workflows, and LLM automation."
+plugins:
+  - jekyll-seo-tag

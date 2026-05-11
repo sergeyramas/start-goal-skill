@@ -1,0 +1,6 @@
+interface:
+  display_name: "Start Goal"
+  short_description: "Turn rough goals into executable Codex goals"
+  default_prompt: "Use $start-goal to turn this rough objective into an executable Codex goal."
+policy:
+  allow_implicit_invocation: true
